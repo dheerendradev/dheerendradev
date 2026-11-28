@@ -9,6 +9,9 @@ Dependency-free, MIT-licensed, Swift Package Manager:
 - **[SecureStorageKit](https://github.com/eeshuu/SecureStorageKit)**: Keychain storage with Face ID / Touch ID, CryptoKit AES-GCM, key rotation and Secure Enclave.
 - **[AppLoggerKit](https://github.com/eeshuu/AppLoggerKit)**: privacy-conscious logging with OSLog, JSON Lines files, redaction, search and export.
 
+#### iOS app templates
+Ready-to-publish SwiftUI apps: Expense Tracker, Invoice Maker, PDF Scanner, Resume Builder, Global Radio and more. **[See all templates →](https://github.com/eeshuu/ios-app-templates)**
+
 #### Writing (Swift Forums)
 - [Swift 6 actors and concurrency: how they work, reentrancy pitfalls, and what's new in 6.2](https://forums.swift.org/t/swift-6-actors-and-concurrency-how-they-work-reentrancy-pitfalls-and-whats-new-in-6-2/90523)
 - [Mutual TLS (mTLS) for iOS 26 with Swift Concurrency](https://forums.swift.org/t/mutual-tls-mtls-for-ios-26-with-swift-concurrency/90484)
