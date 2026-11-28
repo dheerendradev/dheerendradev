@@ -5,12 +5,12 @@ Senior iOS developer with 10+ years in Swift, SwiftUI and Objective-C, based in 
 #### Swift packages
 Dependency-free, MIT-licensed, Swift Package Manager:
 
-- **[DesignSystemKit](https://github.com/eeshuu/DesignSystemKit)**: tokens, typography, components and runtime multi-tenant theming for SwiftUI and UIKit.
-- **[SecureStorageKit](https://github.com/eeshuu/SecureStorageKit)**: Keychain storage with Face ID / Touch ID, CryptoKit AES-GCM, key rotation and Secure Enclave.
-- **[AppLoggerKit](https://github.com/eeshuu/AppLoggerKit)**: privacy-conscious logging with OSLog, JSON Lines files, redaction, search and export.
+- **[DesignSystemKit](https://github.com/dheerendradev/DesignSystemKit)**: tokens, typography, components and runtime multi-tenant theming for SwiftUI and UIKit.
+- **[SecureStorageKit](https://github.com/dheerendradev/SecureStorageKit)**: Keychain storage with Face ID / Touch ID, CryptoKit AES-GCM, key rotation and Secure Enclave.
+- **[AppLoggerKit](https://github.com/dheerendradev/AppLoggerKit)**: privacy-conscious logging with OSLog, JSON Lines files, redaction, search and export.
 
 #### iOS app templates
-Ready-to-publish SwiftUI apps: Expense Tracker, Invoice Maker, PDF Scanner, Resume Builder, Global Radio and more. **[See all templates →](https://github.com/eeshuu/ios-app-templates)**
+Ready-to-publish SwiftUI apps: Expense Tracker, Invoice Maker, PDF Scanner, Resume Builder, Global Radio and more. **[See all templates →](https://github.com/dheerendradev/ios-app-templates)**
 
 #### Writing (Swift Forums)
 - [Swift 6 actors and concurrency: how they work, reentrancy pitfalls, and what's new in 6.2](https://forums.swift.org/t/swift-6-actors-and-concurrency-how-they-work-reentrancy-pitfalls-and-whats-new-in-6-2/90523)
@@ -21,9 +21,9 @@ Ready-to-publish SwiftUI apps: Expense Tracker, Invoice Maker, PDF Scanner, Resu
 - [Swift Beyond iOS: Notes on Embedded Swift and Microcontrollers](https://forums.swift.org/t/swift-beyond-ios-notes-on-embedded-swift-and-microcontrollers/90742)
 
 #### Samples
-- [swift-testing-demo](https://github.com/eeshuu/swift-testing-demo): Swift Testing and XCTest side by side, a verified migration sample (Swift 6.2, Xcode 26).
-- [swift-continuations-demo](https://github.com/eeshuu/swift-continuations-demo): checked-continuation bridges, timeouts and cancellation (SE-0564).
-- [Steady](https://github.com/eeshuu/Steady): a breathing guide that adapts to your live breathing rate, using Presage SmartSpectra.
+- [swift-testing-demo](https://github.com/dheerendradev/swift-testing-demo): Swift Testing and XCTest side by side, a verified migration sample (Swift 6.2, Xcode 26).
+- [swift-continuations-demo](https://github.com/dheerendradev/swift-continuations-demo): checked-continuation bridges, timeouts and cancellation (SE-0564).
+- [Steady](https://github.com/dheerendradev/Steady): a breathing guide that adapts to your live breathing rate, using Presage SmartSpectra.
 
 #### Open source
 Recent merged contributions to iOS, React Native and Kotlin projects, including push notification work in [veil](https://github.com/Miracle656/veil) and [AstralProjection](https://github.com/AstralDeep/AstralProjection), and the [OkTrace](https://github.com/NarendraKumar-2259/OkTrace) OkHttp library.
